@@ -1,0 +1,29 @@
+# Nunu Java Edition v5.6.0 — Android App Entry
+nunu_edition = "Nunu Java Edition"
+nunu_version = "5.6.0"
+nunu_runtime = "Java NunuSubsetRunner"
+
+fn banner() {
+  print "=================================="
+  print nunu_edition + " v" + nunu_version
+  print "Runtime: " + nunu_runtime
+  print "Capabilities: Interpreter + APK Packager"
+  print "=================================="
+}
+
+fn self_test() {
+  a = 15
+  b = 27
+  s = a + b
+  print "Self-test 15 + 27 = " + str(s)
+  if (s == 42) {
+    print "STATUS: OK"
+  } else {
+    print "STATUS: ERROR"
+  }
+}
+
+banner()
+self_test()
+print ""
+print "Nhap lenh Nunu vao o ben duoi va bam Eval Line!"
